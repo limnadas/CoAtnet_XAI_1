@@ -1,0 +1,10 @@
+                         precision    recall  f1-score   support
+
+         adenocarcinoma     0.5789    0.8250    0.6804       120
+   large.cell.carcinoma     0.6327    0.6078    0.6200        51
+                 normal     1.0000    0.9630    0.9811        54
+squamous.cell.carcinoma     0.7907    0.3778    0.5113        90
+
+               accuracy                         0.6857       315
+              macro avg     0.7506    0.6934    0.6982       315
+           weighted avg     0.7203    0.6857    0.6739       315

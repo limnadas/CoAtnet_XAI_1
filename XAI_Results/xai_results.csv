@@ -1,0 +1,11 @@
+index,true_class,predicted_class,confidence,correct
+57,adenocarcinoma,adenocarcinoma,0.9730518460273743,True
+12,adenocarcinoma,adenocarcinoma,0.9982290863990784,True
+140,large.cell.carcinoma,adenocarcinoma,0.9812940359115601,False
+125,large.cell.carcinoma,adenocarcinoma,0.6013369560241699,False
+114,adenocarcinoma,adenocarcinoma,0.9914040565490723,True
+71,adenocarcinoma,adenocarcinoma,0.9933902025222778,True
+52,adenocarcinoma,adenocarcinoma,0.9913095235824585,True
+279,squamous.cell.carcinoma,adenocarcinoma,0.9872499108314514,False
+44,adenocarcinoma,adenocarcinoma,0.7541894316673279,True
+302,squamous.cell.carcinoma,squamous.cell.carcinoma,0.8128857016563416,True
